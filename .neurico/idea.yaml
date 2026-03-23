@@ -1,0 +1,27 @@
+idea:
+  title: Multi-Persona Exaggeration and Convergence
+  domain: nlp
+  hypothesis: 'When large language models simulate multiple personas in dialogue,
+    they initially exaggerate persona differences where there is enough signal, but
+    over time, the personas converge and collapse back to the model''s default. This
+    can be tested by describing personas and then using LLMs instructed with a single
+    persona to rate different dialogue turns.
+
+    '
+  background:
+    description: "When LLMs simulate multiple people in a dialogue, they seem to push\
+      \ the personas apart\u2014but only where they have enough signal to actually\
+      \ differentiate. Everywhere else, the personas quietly collapse back to the\
+      \ model's default. It's like accent drift in a long improv scene\u2014the actors\
+      \ exaggerate early, but the longer it goes, the more everyone sounds the same.\
+      \ Could we test this by describing personas and then using LLMs instructed with\
+      \ just a single persona to rate different dialogue turns?\n"
+  metadata:
+    author: Ari Holtzman
+    source: IdeaHub
+    source_url: https://hypogenic.ai/ideahub/idea/q157ZZulRWvvvxgV6KDo
+    idea_id: multi_persona_exaggeration_and_20260323_095234_1787c6ca
+    created_at: '2026-03-23T09:52:34.472982'
+    status: submitted
+    github_repo_name: multi-persona-exag-claude
+    github_repo_url: https://github.com/Hypogenic-AI/multi-persona-exag-claude
